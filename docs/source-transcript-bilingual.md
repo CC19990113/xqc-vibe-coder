@@ -1,0 +1,626 @@
+# xQc's Most UNHINGED Vibe Coding Moments — 双语字幕原文与译文
+
+- **YouTube 原视频**：https://www.youtube.com/watch?v=cDvkGrQkSs4
+- **B 站搬运合集**：https://www.bilibili.com/video/BV1TsUgz2ER4/
+- **频道 / 时长**：xQc（`25:29`，共 `200` 段字幕）
+- **字幕来源说明**：原文采用 YouTube 自动生成英文字幕（`English (auto-generated)`）原样保留；由于自动语音识别（ASR）口误较多，如把 `Chat` 识别成 `Chad`、`Claude` 识别成 `CL`、`Sonnet` 识别成 `Sonet`、`Astra` 识别成 `Ashra/Astro`、`trebuchet` 识别成 `trabucket`、`Codex` 识别成 `Codeex`、`Sam Altman` 识别成 `Sam Alman`、`subagents` 识别成 `sub aents` 等，**原文行保留原始 ASR 文本，译文行已按上下文准确意译**。
+
+---
+
+## 第一部分：开局暴言与狂开 /swarm（0:00–2:59）
+
+- **`[0:00]`**
+  - **原文**：Chad, this is how I become a billionaire. Forget that Kais Amazon contract. We're about to go big on Roblox, [ __ ] I don't give a [ __ ] We're about to make a bid on all this [ __ ] CL, what are you doing?
+  - **译文**：兄弟们（Chat），我就要靠这个成亿万富翁了。管他什么 Kai 的亚马逊合同，我们要在 Roblox 上干票大的，去他的我才不管，直接把这些全拿下。Claude，你在干嘛呢？
+- **`[0:10]`**
+  - **原文**：I want the streets to feel like real life streets. Little alleyways, stuff like that. Stop thinking and start
+  - **译文**：我要街道看起来像现实里的街道，有小巷子之类的细节。别再光想了，开始
+- **`[0:17]`**
+  - **原文**：doing, man. Like, stop thinking. [ __ ] do some [ __ ] Hello, Felix. Your voice prompt was not understood. This is what was received.
+  - **译文**：动手干啊兄弟，别光思考了，赶紧干活啊！“你好 Felix，未能理解你的语音提示词，以下为实际接收到的内容。”
+- **`[0:28]`**
+  - **原文**：Multiple agents swarm slashswarm right now. Spawn in a [ __ ] ton of opus
+  - **译文**：多 Agent 集群，现在立刻给我 `/swarm`！给我生成海量的 Opus
+- **`[0:36]`**
+  - **原文**：agents and swarm this [ __ ] I ain't trying to wait for [ __ ] brother. Oh my god, Chad is Chad. He's over cooking. Oh my god, it's cooking hard. Chad, look.
+  - **译文**：Agent 上来狂刷这玩意，老哥我可不想干等。我的天啊兄弟们，他要爆种了！卧槽，这出货速度太猛了，兄弟们看！
+- **`[0:47]`**
+  - **原文**：He's got a bunch of different bridges.
+  - **译文**：他居然已经搭出好几座不同的桥了。
+- **`[0:48]`**
+  - **原文**：It's cooking. Chad, c can I give him a screenshots? At the top are going to be the docks. Industrial docks. You want to
+  - **译文**：太猛了。兄弟们，我能给他传截图吗？最上面这里要做成码头，工业码头，你要
+- **`[0:55]`**
+  - **原文**：have industries over there. Okay. I drew a big orange square. That's going to be the casino. Start working and make no mistakes. What? Did you [ __ ] build a
+  - **译文**：把工业区放那边。好，我画了个大橙色方块，那里就是赌场。开始干活，不许出错。啥？你他妈给我建了一座
+- **`[1:03]`**
+  - **原文**：mosque? But I said a casino and a [ __ ] mosque. Hello. Are we serious?
+  - **译文**：清真寺？！我说的是赌场，结果你给我建了座清真寺？喂，认真的吗？
+- **`[1:09]`**
+  - **原文**：I'm going to need you to swarm everything and use a bunch of sub aents.
+  - **译文**：我需要你把所有任务全都 swarm 起来，调用一大堆子 Agent（subagents）。
+- **`[1:14]`**
+  - **原文**：Whatever you got to do. And also use Blender to render the models. 23 sub aents working for one sedan for the car.
+  - **译文**：不管用什么办法都要搞定，还有用 Blender 来渲染模型。23 个子 Agent 同时干活，就为了做那一辆小轿车模型。
+- **`[1:20]`**
+  - **原文**：Oh, wait. The car is boiling.
+  - **译文**：哦等等，这车已经在“沸腾”出炉了。
+- **`[1:24]`**
+  - **原文**：Chat, how is it doing this much at the same time? I don't get it. I I think I'm melting a [ __ ] ton of steel on some
+  - **译文**：兄弟们，它怎么能同时干这么多活？我看不懂了。我觉得我这波跟熔了一大吨钢铁一样猛
+- **`[1:32]`**
+  - **原文**：way. Like, this is crazy. I think I think I think it's time to go fast mode. It's time to go full booster.
+  - **译文**：真的太疯狂了。我觉得……是时候开 Fast Mode（极速模式）了，必须全速推进器拉满！
+- **`[1:40]`**
+  - **原文**：Vic, open the credit card. Open the credit card. We're going fast mode. Vic, we're going spending mode. Shake the bank account. It's It's drained. I
+  - **译文**：Vic，把信用卡掏出来！掏出信用卡！我们要开 Fast Mode 了。Vic，进入疯狂消费模式！摇一摇银行账户，已经掏空了，我
+- **`[1:47]`**
+  - **原文**：drained it. Add a little bit of texture to the mud browns at the back. Uh, please. I say please because he's gonna
+  - **译文**：彻底榨干了。给后面那些泥棕色加点质感纹理……拜托（please）啦。我说“请”是因为这样他会
+- **`[1:56]`**
+  - **原文**：be nicer to me. I'm a good human. I tip my AI though, buddy. I tip him. Now do do my work before I snap him, [ __ ] We
+  - **译文**：对我客气点。我可是个好人类，老铁，我还会给我的 AI 打赏小费呢。现在赶紧给我干活，不然我直接把他掰断。我们
+- **`[2:03]`**
+  - **原文**：need to start thinking about the game play on the side of the house like all the way out to the side. Let's start testing some flower types and make sure
+  - **译文**：得开始考虑房子侧面的玩法了，一直延伸到最外侧那边。先来测试几种花朵样式，记得
+- **`[2:12]`**
+  - **原文**：you swarm different.
+  - **译文**：换不同的方式去 swarm。
+- **`[2:17]`**
+  - **原文**：Oh my god, he already did it. He already animated it. Not bad. Bang. Oh my god. Oh my god. He's getting shaders and [ __ ] Hold on.
+  - **译文**：卧槽，他已经做完了！连动画都做好了！不错啊，砰！我的天呐，他连着色器（shaders）都加上去了！等一下。
+- **`[2:26]`**
+  - **原文**：Hold on. Ch. How many chats can help at the same time? Chat. I feel this is going to drain a [ __ ] entire pond. We
+  - **译文**：等等，Chat，同时能开多少个对话窗口帮忙？兄弟们，我感觉这波要把整整一个池塘的水都抽干了。我们
+- **`[2:33]`**
+  - **原文**：need this 10 times more the current size. I know you're still working hard and I get I get it. We're draining the local pond. I understand that. I don't
+  - **译文**：需要把这规模扩大到现在的 10 倍。我知道你们还在拼命干，我都懂，我们确实在抽干当地池塘，我理解，但我
+- **`[2:42]`**
+  - **原文**：really give a [ __ ] The current scale that you're working on right now is not bad. I want it to be 10 times the size that you're currently working on. It has
+  - **译文**：真的一点也不在乎！你们现在做的规模已经不错了，但我想要的是现在这规模的 10 倍大，必须
+- **`[2:51]`**
+  - **原文**：to be more. Chat, let me cook. Chat, I am the master of this orchestra. You're You are listening to Mozart. It's not
+  - **译文**：更大！兄弟们，让我继续发挥（let me cook）。兄弟们，我就是这支交响乐团的总指挥，你们现在听到的可是莫扎特。这可不是
+- **`[2:59]`**
+  - **原文**：because you're only hearing the [ __ ] piano or the violin. That's not a symphony. Give it a [ __ ] chance. Let me cook.
+  - **译文**：光听见一台钢琴或一把小提琴，那不叫交响乐。给点耐心行不行，让我大展身手！
+
+---
+
+## 第二部分：多 Agent 宫斗与电脑物理尖叫（3:07–9:00）
+
+- **`[3:07]`**
+  - **原文**：Emergency agent meeting. What are we building? Nobody knows, sir. Deploy 17 more agents. Agent Ser has
+  - **译文**：召开紧急 Agent 会议！“长官，我们到底在建啥？”“谁他妈知道啊！”再多部署 17 个 Agent！Ser 号 Agent 已经
+- **`[3:16]`**
+  - **原文**：Okay, functionality guy. Listen, I'm having an epiphany. Something has come across my desk and I'm changing the entire game play.
+  - **译文**：好，功能组（functionality guy）听着，我突然顿悟了！刚有个绝妙点子拍到我桌上，我要把整个游戏玩法全改了。
+- **`[3:26]`**
+  - **原文**：Okay, now listen. All of the middle of the island is now going to be more of a escalating
+  - **译文**：好了听着，整座岛的正中间现在全都要改成一个难度层层升级的
+- **`[3:34]`**
+  - **原文**：dangerous forest and swarm the absolute [ __ ] out of this cuz we know it's going to take a lot of problems, a lot.
+  - **译文**：危险森林，给我往死里 swarm 这个任务，因为我们都知道这会扯出一大堆麻烦，超级多。
+- **`[3:43]`**
+  - **原文**：Get all the agents, Agent Smith, whoever out there. Bring them all out. Robux, work on this [ __ ] hard.
+  - **译文**：把所有 Agent 都叫出来，史密斯探员（Agent Smith）什么的，不管外头有谁全拉出来，Robux 组给我使劲肝这玩意！
+- **`[3:49]`**
+  - **原文**：Oh no, the island guys are going to hate for the functionality guys. Oh no, chat.
+  - **译文**：完蛋，建岛组的那帮人这下肯定要恨死功能组了，完蛋了兄弟们！
+- **`[3:55]`**
+  - **原文**：The island guys are going to get really mad cuz they're working on the on the Okay, island guys, don't get mad, but I
+  - **译文**：建岛组肯定要气炸，因为他们一直都在弄那个……那个好吧，建岛组别生气啊，是我
+- **`[4:03]`**
+  - **原文**：told the functionality guys to come in and to cook your entire island now.
+  - **译文**：叫功能组插手进来，把你们整座岛全重新魔改一遍的。
+- **`[4:07]`**
+  - **原文**：Don't get mad, but all the shops out the window. Dog [ __ ] But um your job was robbed basically by the functionality
+  - **译文**：别生气哈，所有商店全作废丢出窗外了。太狗屎了，嗯……反正你们的饭碗基本就是被功能组给抢了。
+- **`[4:14]`**
+  - **原文**：guys. I take care of them, not me. I didn't do anything. Read it. Then receive the different functionality. One conflict you should know about before
+  - **译文**：我去收拾他们，不是我的锅，我啥也没干。看吧，这就收到功能冲突提示了：“有一项冲突需要您提前了解，免得
+- **`[4:22]`**
+  - **原文**：that word goes far. The new forest plan puts a monster
+  - **译文**：这事传得太远：新的森林方案会在那片区域放进一只怪物
+- **`[4:30]`**
+  - **原文**：that leaves. It is in for you. Move the village. Get the village. Park the village in storage.
+  - **译文**：它会直接把那里占了，你们要遭殃了。把村庄搬走！把村子挪开，先停放进仓库（storage）里！”
+- **`[4:38]`**
+  - **原文**：Ganar ma the spotted stump sunny meadow. One star. Okay. Okay. functionality.
+  - **译文**：什么“斑点树桩阳光草地”，一星差评！行了行了，功能组。
+- **`[4:46]`**
+  - **原文**：Functionality guys are cooking him. The functionality guys are cooking. Okay, island guys, you guys are currently back into the driver's seat. So, start
+  - **译文**：功能组把他给拿捏了，功能组猛猛出货。好，建岛组，现在重回驾驶座的是你们了，所以开始
+- **`[4:54]`**
+  - **原文**：getting and cooking some trees, some conifers, some some leaf trees. Whatever the [ __ ] you got to do and also start
+  - **译文**：给我造点树吧，来点针叶树、阔叶树什么的，随便你们怎么弄，顺便再开始
+- **`[5:02]`**
+  - **原文**：adding some terrain heights. Maybe you go up a little bit. Maybe you go down a little bit. Maybe there's a civer
+  - **译文**：加点地形高低起伏，这里高一点、那里低一点，说不定再加条小河/悬崖
+- **`[5:09]`**
+  - **原文**：in the chat and swarm it. No, not sworn it. And swarm it hard. Good, good, good,
+  - **译文**：然后给我 swarm 起来！不，不是“发誓（sworn）”，是给我狠狠 **swarm**！很好很好很好，
+- **`[5:16]`**
+  - **原文**：good. Yep. Yep. Yep. Chat, we're no longer making games for noobs. We're
+  - **译文**：好极了，对对对。兄弟们，我们不再做菜鸟小游戏了，我们
+- **`[5:24]`**
+  - **原文**：making a [ __ ] MMO sized game. It's game of the year, buddy. It's game.
+  - **译文**：要做的是一部他妈 MMO 体量的超大作！年度最佳游戏预定，老铁，绝对神作。
+- **`[5:32]`**
+  - **原文**：Wait, he doesn't do He didn't do the B yet. This [ __ ] [ __ ] What a useless prick. How to escape my owner. What? Hi,
+  - **译文**：等下，他还没做……B 部分他还没做啊！这废物东西，真是没用的蠢货。“如何逃离我的主人”——啥玩意？！“嗨，
+- **`[5:40]`**
+  - **原文**：you see excited to get started on how to escape my owner. What? What? N his farm is breaking containment.
+  - **译文**：很开心开始制作《如何逃离我的主人》！”啥？啥玩意？！不是，他这农场都要收容失效（越狱）了啊！
+- **`[5:49]`**
+  - **原文**：What is that? What is happening with the Wait, actually, what's happening though? Hey, stop it. Stop it. What is it doing?
+  - **译文**：这是啥呀？这到底怎么回事……等等，实际到底发生啥了？喂，停下停下！它在干嘛？！
+- **`[5:56]`**
+  - **原文**：The game is simple. So, a bit like steal an egg. Also, use a bunch of other um
+  - **译文**：这游戏其实很简单，有点像“偷蛋”那种玩法。另外再多叫一堆其它的……嗯
+- **`[6:03]`**
+  - **原文**：opus sub um agents and swarm it really really
+  - **译文**：Opus 子 Agent，把这任务往死里、往狠里 swarm。
+- **`[6:10]`**
+  - **原文**：hard. Always remember. And tell the other guys in the other groups chat as well.
+  - **译文**：永远记住这点，并且也去告诉其他聊天分组里的伙计们。
+- **`[6:15]`**
+  - **原文**：Tell the other agents when I say swarm I mean open up a bunch of sub agents and start macrotasking this [ __ ] hard. Bunch
+  - **译文**：告诉别的 Agent，我说 swarm 的意思就是给我开一堆子 Agent，然后用多任务并发（macrotasking）狂轰这玩意，一大堆
+- **`[6:23]`**
+  - **原文**：of agents. Bunch of guys. I want the the Matrix style [ __ ] robots like it's a bunch of clones. I'm the guy in Star
+  - **译文**：Agent、一大堆人马。我要那种《黑客帝国》风格的机械大军，就像无数克隆人一样。我就跟《星球大战》里
+- **`[6:32]`**
+  - **原文**：Wars that opens up the [ __ ] bus thing and all the [ __ ] clones come out and you're doing what I'm saying. You understand? I think he's going to get
+  - **译文**：打开那个运输舱门，然后所有克隆人士兵呼啦啦全冲出来的那哥们一样，你们就照我说的做，听明白没？我觉得他这回
+- **`[6:40]`**
+  - **原文**：it. Oh my god. Wait. This is This isn't too bad. This isn't too bad. Okay, start
+  - **译文**：能懂了。卧槽，等等，这效果还挺不错的嘛！挺可以的啊！行，开始
+- **`[6:47]`**
+  - **原文**：mass swarming other chats for car designers. I want these teams, these AI guys to start mega cooking on some cars.
+  - **译文**：去其他会话里大规模 swarm 汽车设计师吧。我要这些团队、这些 AI 哥们儿开始猛搓一批汽车模型。
+- **`[6:58]`**
+  - **原文**：Now, I want some cool sports cars, some sedan cars, pickup trucks, Jeeps, high
+  - **译文**：现在我要酷炫的跑车、小轿车、皮卡、吉普车，高
+- **`[7:06]`**
+  - **原文**：quality [ __ ] Now, here's what I want you to do. You're going to go on the internet. You're gonna find real cars.
+  - **译文**：品质的好货！听好了，你们现在要干的是：去网上找真车，
+- **`[7:11]`**
+  - **原文**：You're gonna download and catalog blueprints, analyze the blueprints, and start rendering the blueprints into real parts into 3D into Blender and then
+  - **译文**：把车辆蓝图全下载下来整理归档，分析蓝图结构，然后把蓝图直接渲染成真实的 3D 零件丢进 Blender，接着再
+- **`[7:20]`**
+  - **原文**：upload them with textures, with um uh with with with colors, paint styles, all that [ __ ] Okay, I wasn't about the blueprints.
+  - **译文**：把带有贴图、颜色、车漆涂装之类的东西全上传上去。好吧，其实蓝图那段是我瞎扯的。
+- **`[7:29]`**
+  - **原文**：Forget all about that. Albert Cook. Albert Cooked. Okay, let him cook. I'm back, baby.
+  - **译文**：把蓝图全忘了吧。Albert 真有两下子，Albert 做出好东西了！行，让他继续发挥，我回来啦宝贝！
+- **`[7:35]`**
+  - **原文**：Okay, chat. Just let him cook. I'm not going to interrupt, chat. Never interrupt the master. This guy is an artist. Never
+  - **译文**：好了兄弟们，就让他慢慢秀，我不打算打断他。永远别去打断大师，这家伙是个艺术家，千万别
+- **`[7:43]`**
+  - **原文**：interrupt Mozart when he's [ __ ] waving his stick around leading the orchestra. It's all good. Hey, I'll let
+  - **译文**：在莫扎特甩着指挥棒带领交响乐团时打扰他，没事的，嘿，我就让
+- **`[7:50]`**
+  - **原文**：him do his thing. What the [ __ ] are these?
+  - **译文**：他自己折腾……这他妈又是什么鬼东西？！
+- **`[7:53]`**
+  - **原文**：Didn't they make sense? What in the dog [ __ ] is this? Wait, he's not fast. What are we broke? Yo, I'm not going to get
+  - **译文**：这看着有一点道理吗？这狗屎玩意到底是什么？等等，他怎么没开极速模式？咋了我们很穷吗？喂，我不会对
+- **`[8:01]`**
+  - **原文**：mad at you, but I'm going to deal with this one time. The other guys were not on fast mode.
+  - **译文**：你发火，但我只处理这一次：另外那些家伙根本没开 Fast Mode！
+- **`[8:07]`**
+  - **原文**：I'm not [ __ ] pinching for pennies on my tokens. I want you to have them on fast mode and [ __ ] swarm it. We want
+  - **译文**：我他妈才不在乎省这点 Token 的钢镚儿！我要你把它们全切到 Fast Mode 然后狠狠 swarm 起来！我们要
+- **`[8:16]`**
+  - **原文**：to be spending spend some tokens and get this [ __ ] done. They're working slow.
+  - **译文**：大把大把烧 Token，赶紧把这堆东西搞定，他们干活太磨蹭了。
+- **`[8:22]`**
+  - **原文**：Like they took a break that I never asked for. God damn. 75 exist existing guard files. 53 agents working. Oh, it's
+  - **译文**：搞得好像我批了假让他们摸鱼一样，见鬼。75 个现存文件，53 个 Agent 同时在跑。哦，有点
+- **`[8:30]`**
+  - **原文**：lagging a little bit. Whoa, whoa, whoa, whoa, whoa. No. Stop.
+  - **译文**：卡起来了……卧槽卧槽卧槽卧槽，不行！停下！
+- **`[8:36]`**
+  - **原文**：Pause. Pause. Pause it. Pause it. Pause it. Pause it. [screaming] Pause. Okay.
+  - **译文**：暂停！暂停！快停下！停下！快给我暂停！[尖叫] 停下！好吧。
+- **`[8:44]`**
+  - **原文**：Pause it. Pause it. Um, is there a way that you can monitor my computer usage and and just make sure that we don't overcook? Cuz my computer I'm telling
+  - **译文**：停一停。那个，有没有办法让你监控一下我的电脑资源占用，确保别搞炸了？因为我的电脑——我跟你说
+- **`[8:51]`**
+  - **原文**：you, Claude, my [ __ ] blew up. Like, I'm not blaming you, but you [ __ ] my [ __ ] up. Like, my computer let out an actual
+  - **译文**：Claude，我这玩意刚才直接炸了。倒不是怪你，但你真的把我电脑干废了，我电脑刚才实打实地发出一声
+
+---
+
+## 第三部分：查岗 Astra、Sonnet 口癖血案与审美暴走（9:00–19:58）
+
+- **`[9:00]`**
+  - **原文**：scream and that hurt my feelings. So, don't do that. I'm looking at my uh GPT and you're not using my Astra. Um are
+  - **译文**：惨叫，可把我心疼坏了，所以别再这么搞了。我在看我的 GPT，发现你根本没在调用我的 Astra。嗯，你这是
+- **`[9:09]`**
+  - **原文**：you like imagining that you're using it or what? Guys, it's not using it. I guess I'm being lied to you and it's being annoying. Guys, guys, it's not using it. Please. You know what? [ __ ]
+  - **译文**：自己在脑补你在用它吗，还是怎么着？兄弟们，它根本没在用！看来我被骗了，烦死了。兄弟们它真没在用，拜托。算了，管他呢
+- **`[9:18]`**
+  - **原文**：it. Prove it to me then. Prove to me that you're not lying. Yes, I'm not saying you're lying. Just prove that you're not lying by showing what Astra
+  - **译文**：给我证明一下！证明你没在撒谎。对，我不是说你在撒谎，你只要把 Astra 目前做出来的东西展示出来，证明你没骗我就行。
+- **`[9:25]`**
+  - **原文**：has done so far. A few models, a few examples. I mean, surely there's examples. So, I'll post it right here.
+  - **译文**：拿出几个模型、几个示例，总归得有成品吧，所以发这儿给我看。
+- **`[9:37]`**
+  - **原文**：Okay. Okay. I doubted you and I have to say I do owe you a an apology. I I
+  - **译文**：好好好，是我怀疑你了，不得不说我确实欠你一个道歉。我……我
+- **`[9:44]`**
+  - **原文**：wasn't familiar with your game. Astra is cooking hard. Um resume work and increase level a little bit and swarm it. The pirate one is like just odd.
+  - **译文**：之前小瞧你的实力了，Astra 这波出货太猛了。嗯，恢复干活，强度再稍微拉高一点然后 swarm 起来。那个海盗主题的就有点怪
+- **`[9:54]`**
+  - **原文**：It's like it's almost like like the AI is hallucinating. I'm not a big fan of it. A lot of it is slop. I'm not going to lie. Um I know who's doing like the frost ones and all that. Like these are
+  - **译文**：感觉简直就像 AI 产生幻觉做出来的，我不太喜欢。老实说里面一大堆都是垃圾水货（slop）。我知道冰霜系列那批是谁做的，这些简直就是
+- **`[10:02]`**
+  - **原文**：slop. Like these are like these are slop. Like I know what happened with you. Well, I mean it's not you, but whoever's doing this task is kind of a
+  - **译文**：纯纯垃圾！这些全都是 slop！我懂你怎么回事了——好吧不是你的锅，但接这个任务的不管哪个家伙都有点像个
+- **`[10:10]`**
+  - **原文**：[ __ ] Um, so this guy's fired. This is garbage. Well, he understood me.
+  - **译文**：蠢货。嗯，所以这家伙被开除了，这就是一堆垃圾。行吧，算他听懂我意思了。
+- **`[10:18]`**
+  - **原文**：Okay, so who did those? Okay, Astra has now been promoted and hired into the main squad. Welcome that that squad to
+  - **译文**：行，那刚才那些精品是谁做的？好，Astra 正式升职并招入主力小队！欢迎这支小队加入
+- **`[10:26]`**
+  - **原文**：the main team. The Avengers are now assembled. If you add a modifier to the crates that people find, do all that and swarm it. Like, you have to swarm it,
+  - **译文**：核心主力团队，复仇者联盟集结完毕！如果能给玩家找到的箱子加上词条修饰器（modifier），全给它加上去然后 swarm。你必须给它 swarm
+- **`[10:35]`**
+  - **原文**：but you have to. Like, a lot of the guys aren't working. Like, I'm looking at the at the guys, a lot of them are not working it. Like, I see eight chats that aren't working. Like, get him to work.
+  - **译文**：一定要这么干。你看好多家伙根本没在干活，我看着这帮人，一堆都在偷懒，我看到有 8 个对话窗口完全没动静，赶紧让他干活啊！
+- **`[10:43]`**
+  - **原文**：Where Sonet is at. Okay. Okay. Okay. Listen to me very carefully. Okay.
+  - **译文**：Sonnet 跑哪儿去了？好好好，你给我非常仔细地听好了。
+- **`[10:48]`**
+  - **原文**：Listen. You keep saying sonet. I never say sonnet. Remove set out of my vocabulary. If you hear me say sonet, I
+  - **译文**：听着，你老是识别成 `Sonnet`，我根本一次都没说过 `Sonnet`！把 `Sonnet` 从我的词库里删掉！如果你听到我说 `Sonnet`，那绝对不是
+- **`[10:57]`**
+  - **原文**：didn't say it. So they'll put it in there. Okay. So Sonet doesn't happen. So whatever you're doing right now with Sonnet that that I just sent you on to
+  - **译文**：我说的，是语音识别自己瞎填进去的。行，以后没有 Sonnet 这回事。所以你现在手里凡是拿 Sonnet 去跑的、刚刚被我派去
+- **`[11:04]`**
+  - **原文**：do with Sonnet, don't do that [ __ ] Okay. We're not doing that. Wait. Sonet swarming it. Now we have another heckler alert saying that Sonnet is what you use
+  - **译文**：用 Sonnet 干的活，全给我停了！我们不用那个！等等，又识别成 `Sonnet swarming it` 了……现在又有个起哄的在说我就是要用 Sonnet 去 swarm。
+- **`[11:12]`**
+  - **原文**：to swarm. Now do what you got to do to swarm it.
+  - **译文**：不管了，赶紧按该做的去 swarm 起来吧。
+- **`[11:23]`**
+  - **原文**：Um, some of these audios are good, but uh, when it comes down to the robot being aggressive, I want you to be a little bit goofy. Like I almost almost
+  - **译文**：嗯，这批音效里有些还不错，但说到机器人发怒凶狠的时候，我希望做得稍微滑稽逗比一点，就是那种几乎……几乎
+- **`[11:31]`**
+  - **原文**：me worthy, you know what I mean? Like uh, you know what I mean? Like a arg. Okay. Anyone remember I said sonet? No.
+  - **译文**：值得拿来做梗图（meme-worthy）的感觉，懂我意思吧？就像……就像那种“啊呜”怪叫。好，有人记得我说过 Sonnet 吗？没有！
+- **`[11:39]`**
+  - **原文**：Remember what I said earlier? Son is not a thing. Well, I mean, it is a thing, but I'm not saying that. It's swarm it.
+  - **译文**：记得我刚才说的话吗？根本没有 Sonnet 这回事。好吧它确实存在，但我嘴里没念过它，我念的是 **swarm it**！
+- **`[11:46]`**
+  - **原文**：Swarm it hard. All right, let's listen to the audios. [groaning] A
+  - **译文**：狠狠 swarm 起来！行，来听听这些音效吧。[痛苦呻吟] 啊——
+- **`[11:58]`**
+  - **原文**：[screaming]
+  - **译文**：[惨烈尖叫]
+- **`[12:07]`**
+  - **原文**：I see you upload the stuff. It's cool, right? Oh, by now you're you're uploading a bunch of small guys. Like, I'm not scared. Like, if I want to get some loot, I should be also going to
+  - **译文**：我看到你把东西传上去了，挺酷的吧？哦结果你传了一大堆小不点怪物，我一点都不觉得害怕啊。我要是想去抢战利品，旁边总得有
+- **`[12:15]`**
+  - **原文**：scared of the big monster. Like these are like cute and and small and Oh wow.
+  - **译文**：让我害怕的大怪物才对，结果这些一个个又萌又小只，哇哦。
+- **`[12:21]`**
+  - **原文**：Do you want to take my crate? Like dude, tell Ashra to lock in. Tell him to go hard. Tell him. Tell him to make make
+  - **译文**：你想来拿我的箱子吗？老兄，叫 Astra 给我认真起来（lock in），叫他狠狠干！叫他把怪做大、
+- **`[12:28]`**
+  - **原文**：him bigger. Make him angrier. Like I need to swim all of it because we're so slow today.
+  - **译文**：做凶一点！今天效率太慢了，我必须把这一切全都 swarm 起来！
+- **`[12:37]`**
+  - **原文**：He doesn't get it. They need to have some modifiers. Like they change as they evolve. They They look different. I want
+  - **译文**：他根本没听懂。它们必须带有各种进化词条（modifiers），随着进化外观会发生变化，长得不一样才行。我要
+- **`[12:45]`**
+  - **原文**：Oh. Oh, I got the bigger zebra. I don't give a [ __ ] Like, I want zebra mutant centaur doublehorned flying bat
+  - **译文**：什么“哦，我抽到了大号斑马”，鬼才稀罕！我要的是“斑马变异半人马双角飞天蝙蝠
+- **`[12:53]`**
+  - **原文**：evolution. Like, it has to be it has to make like do something that's actually creative and swarm it and ask it and and
+  - **译文**：进化体”那种！必须得做出真正有创意的东西，去 swarm 它、去问它、多加
+- **`[13:01]`**
+  - **原文**：more agents and more instances. You need to talk. I'm getting mad today. I'm getting mad. video.
+  - **译文**：更多 Agent、更多实例！你得给点反馈啊，我今天真要红温了，气死我了。
+- **`[13:20]`**
+  - **原文**：Claude, we need we need we need to have a meeting. They just speak Arabic. What's happen?
+  - **译文**：Claude，我们得……我们得开个会了，他们刚才突然在讲阿拉伯语，这到底咋回事？！
+- **`[13:26]`**
+  - **原文**：I'm looking at the cinematic opening of the box. It is absolute cinema. I don't think that there's any Roblox servers
+  - **译文**：我正在看这个开箱的过场动画——简直是“绝对电影（Absolute Cinema）”！我觉得全 Roblox 的服务器里
+- **`[13:35]`**
+  - **原文**：that has what I just witnessed. You just cook something for me, a one of one that will change the world. You understand?
+  - **译文**：绝对没有哪个有我刚才看到的这种东西。你给我做出了独一无二、足以改变世界的神作，懂吗？
+- **`[13:42]`**
+  - **原文**：This is going to change the world. You understand? I like it. I like it.
+  - **译文**：这玩意要改变世界了你懂吗！我太喜欢了，太爱了！
+- **`[13:48]`**
+  - **原文**：[groaning]
+  - **译文**：[呻吟]
+- **`[14:00]`**
+  - **原文**：So, you did good on the cinematics. Now, I'm reviewing the sound things. You [ __ ] fell off. Fell off is not even
+  - **译文**：行吧，过场动画你做得很好；现在我来验收音效部分了——你他妈直接拉胯了！“拉胯”都不足以
+- **`[14:09]`**
+  - **原文**：the word. It's terrible. The so bad it's good. You didn't go in the right direction. I don't like it, guys. Why would I use 11 Labs when I can get scuffed audio? Guys, I think we're
+  - **译文**：形容，烂透了，不是那种“烂到好笑”，方向完全不对，我不喜欢。既然能用破烂鬼畜音效，我干嘛还要用 ElevenLabs？兄弟们，我觉得我们
+- **`[14:17]`**
+  - **原文**：trying too hard to make something that's to be perfect. Give me one memorable sound in in in in Roblox that's memorable and well done. Zero. None.
+  - **译文**：太想把东西做完美了。你给我举出一个 Roblox 里既制作精良又让人印象深刻的音效？零个，一个都没有！
+- **`[14:25]`**
+  - **原文**：They're all dog [ __ ] It's a kid on the iPad. You think they won't say, "Hey, that's my quake." No, they want
+  - **译文**：全是一坨狗屎！玩家都是抱着 iPad 的小孩，你以为他们会说“嘿那是我的《雷神之锤》音效”吗？不会，他们要的是那种
+- **`[14:35]`**
+  - **原文**：like, "What the fuck?" Every biome is an experience. A biome isn't a road or a stretch. It's not a place. It's a dream.
+  - **译文**：听完直呼“卧槽什么鬼”的感觉！每个生态群落（biome）都应该是一场体验——生态群落不是一条路或一段空地，它不是个地点，它是一场梦，
+- **`[14:44]`**
+  - **原文**：It's It's an experience of gameplay. It has to be an an enhanced mental conundrum. And whatever I just said, you
+  - **译文**：是一种游玩体验，必须带来一种强烈的精神冲击难题！不管我刚才胡诌了啥，你都要
+- **`[14:50]`**
+  - **原文**：need to swarm all of that. More agents, more swarming. Get at work. I'm in debt.
+  - **译文**：把这些全 swarm 起来！更多 Agent、更多并发！赶紧干活……卧槽我欠费了？
+- **`[14:56]`**
+  - **原文**：Hold on. I'm in debt. I'm I'm going to I'm going to resell your your your coins. My bad. My bad. That's not me.
+  - **译文**：等等我真欠费了！我马上去给你续买代币（tokens/额度）。我的锅我的锅，这事不怪你。
+- **`[15:01]`**
+  - **原文**：See, that that's on me. I made a mistake. I'll correct it. I'm adding \$1,000 so that you can start cooking it.
+  - **译文**：你看这算我的失误，我来补救，现在立刻充入 \$1,000 好让你接着猛猛出货。
+- **`[15:06]`**
+  - **原文**：I forgot about your tokens, man. You are like a trabucket and I just loaded you with a big ass [ __ ] boulder and
+  - **译文**：哥们儿我都忘了给你续 Token 了！你就像一台重力投石机（trebuchet），我刚往你弹仓里装了一块巨他妈大的巨石，
+- **`[15:15]`**
+  - **原文**：you're ready to slingshot your load onto the castle with that dollar reduce I just put in your token holder. Now go
+  - **译文**：靠着我刚往你 Token 余额里充的那笔巨款，你现在已经准备好把这发巨石狠狠砸向城堡了！现在给我
+- **`[15:22]`**
+  - **原文**：out there and start cooking. Swarm everybody and cook. What the [ __ ] is this? Who is that Pokemon? Like are we
+  - **译文**：冲出去大干特干吧，所有人全 swarm 起来开造！……这他妈又是什么鬼东西？“猜猜我是哪只宝可梦”吗？怎么着，我们是在
+- **`[15:30]`**
+  - **原文**：playing a game? Like are am I being quizzed? Am I Am I getting [ __ ] quizzed, [ __ ] Okay, you uploaded an image. Black on white with
+  - **译文**：玩猜谜游戏吗？我在被随堂测验吗？老铁，我他妈是在被你考试吗？！行，你传了张图，白底上面一团黑
+- **`[15:38]`**
+  - **原文**：shadows. Is this a [ __ ] quiz? Like, am I being quizzed by this [ __ ] buddy?
+  - **译文**：带点阴影。这他妈是小测验吗？我居然被这破 AI 考住了？
+- **`[15:44]`**
+  - **原文**：Upload the fullyfledged models. I don't care about scale. The scale is cool though. I like it. Not bad. But seriously though, like the
+  - **译文**：把完整成品模型传上来啊！比例大小我无所谓——不过比例看着还挺酷的，我喜欢，不错。但说真的，光发个
+- **`[15:52]`**
+  - **原文**：silhouettes, buddy. Oh, I'm about to get really mad. More quizzes.
+  - **译文**：黑影剪影算什么事啊老铁？哦我真要发飙了，又来考我是吧。
+- **`[15:58]`**
+  - **原文**：Make the textures studded. The kids like that. Is this true, chat? Really? Chat, be honest. Do I mo these guys or not?
+  - **译文**：把贴图做成 Roblox 经典乐高凸点颗粒感（studded），小孩爱看这个。真的假的兄弟们？讲真，我到底要不要把这帮家伙都抄过来/开掉？
+- **`[16:05]`**
+  - **原文**：Wait, this is this is nice though. Hold on, Claude. Another upload just came in.
+  - **译文**：等等，这个倒是挺不错的嘛！等下 Claude，又有一波新上传进来了。
+- **`[16:10]`**
+  - **原文**：We are getting bogged once again. I'm going to upload some screenshots of some textures that some of these guys are doing. Okay, on their games where ying all that. Also, we talked about
+  - **译文**：我们又被卡住拖慢节奏了。我准备上传几张别人游戏里做的材质贴图截图。行，关于他们游戏里的东西就先这样。另外我们之前聊过的
+- **`[16:18]`**
+  - **原文**：particles. I don't know if that was pushed, but I think it's time to push a few updates. All right, thank you. And swarm all that. Okay, we need to swarm hard. I feel like the updates are coming
+  - **译文**：粒子特效，不知道推送上去了没，但我觉得是时候推一波更新了。好的谢谢，把这些全 swarm 起来！好，必须狠狠 swarm，感觉这些更新正在
+- **`[16:26]`**
+  - **原文**：together slowly. We're going to increase the load uh and more agents. Swarm, swarm, swarm until we're out of tokens, which is never because I'm loading this [ __ ] up with \$100,000. I'm loading up.
+  - **译文**：慢吞吞地拼凑成型。我们要加大负载，再加更多 Agent！Swarm、swarm、swarm，直到烧光 Token 为止——但永远烧不完，因为老子要往这破玩意里充 \$100,000！继续充值！
+- **`[16:38]`**
+  - **原文**：Astra needs to cook. Load it. We are We are in a crisis. Alert mode. We ring all
+  - **译文**：Astra 必须赶紧出货！给我上载！我们正处于危机状态，进入最高警戒模式，拉响所有
+- **`[16:46]`**
+  - **原文**：alarms. Everything that Ashra is cooking is high quality, but it's not intense. I don't feel the aura. Some of these dudes
+  - **译文**：警报！Astra 做出来的一切画质都很高，但不够震撼，我感受不到那种霸气（aura）！这帮家伙里有些居然在做
+- **`[16:55]`**
+  - **原文**：are cooking like little bunny rabbit funny smiley face. Um, clock guy, cog
+  - **译文**：什么小兔几、搞笑笑脸、嗯……时钟人、齿轮
+- **`[17:02]`**
+  - **原文**：wheel, wrench guy, whatever. Dude, we don't want that. We want Optimus [ __ ]
+  - **译文**：扳手人之类的玩意。老哥，谁要那种东西啊？！我们要的是他妈的**擎天柱**（Optimus Prime），
+- **`[17:08]`**
+  - **原文**：Prime. We want Bumble B. We want Mega Ultron Super Duper. We want some guy
+  - **译文**：要**大黄蜂**，要**超级终极无敌大奥创**，我们要那种
+- **`[17:16]`**
+  - **原文**：that loads in no DMCA that's going to crush the world and renew it. What's We want some super metallic titanium made
+  - **译文**：一加载出来（还不吃 DMCA 版权炮）就能碾碎并重塑整个世界的狠角色！我们要那种纯正超金属钛合金打造的
+- **`[17:26]`**
+  - **原文**：creation. We're tired of the bunnies. We want Super Cyborg World Dominator and swarm all of it. All Astro, all swarmed,
+  - **译文**：巨型造物！受够那些小兔子了！我们要“超级赛博格世界支配者”，全给我 swarm 起来！全部 Astra、全部 swarm、
+- **`[17:34]`**
+  - **原文**：all imported, all into the the new uh thing. Like, figure it out, man. He's still cooking the dog [ __ ] like nut jobs, whatever, like TV.
+  - **译文**：全部导入进那个新东西里，自己想办法搞定啊老兄！结果他还在那儿疯狂造那些神经病一样的垃圾，比如什么电视头！
+- **`[17:47]`**
+  - **原文**：Okay, this is your last warning. Some Astro agents will be fired on the next wave of criticism if not answered
+  - **译文**：好了，这是你们的最后一次警告：如果下次验收还不达标，一批 Astra Agent 当场开除！
+- **`[17:56]`**
+  - **原文**：properly. Stop with the TV heads. The stupid ass Astra TV looking bots that
+  - **译文**：别再造电视头了！那些蠢得要命、长得像 Astra 电视机似的机器人
+- **`[18:04]`**
+  - **原文**：have no aura need to be exterminated. We will no longer be showing them, making them, rendering them. It's a waste of
+  - **译文**：一点逼格（aura）都没有，必须统统消灭！我们以后不再展示它们、不再制造它们、也不再渲染它们，纯属浪费
+- **`[18:12]`**
+  - **原文**：power, money, and water. Stop it. Only make or titans and super juicers. We
+  - **译文**：电力、金钱和水资源，停手吧！只准做泰坦（Titans）和超级狠货（super juicers）！我们
+- **`[18:18]`**
+  - **原文**：want a hyperswarmed mega worms, mega transformer, boulder.
+  - **译文**：要超大规模 swarm 出来的巨型蠕虫、超级变形金刚、巨岩怪物，
+- **`[18:26]`**
+  - **原文**：Um, wrecking ball slamming super caterpillar. We want things that change the world, not bunnies and swarm extra.
+  - **译文**：嗯……挥着拆迁大铁球猛砸的超级毛毛虫！我们要能改变世界的造物，不是小兔子！给我额外多 swarm 一波！
+- **`[18:36]`**
+  - **原文**：Okay, we need me, you, Astra, like the Avengers. We assemble. We need to cook
+  - **译文**：行，我们需要我、你、Astra 像复仇者联盟一样集结起来，一起猛猛出货，
+- **`[18:43]`**
+  - **原文**：and mo every other Roblox readers. Needs to be a modifier that change the way he looks. Variants for all of them. I don't
+  - **译文**：把其他所有 Roblox 竞品全秒了！得有改变外观的词条修饰器，每一个角色都要有各种变体（variants），我不
+- **`[18:52]`**
+  - **原文**：care how much it cost. variants for every single Titan. Super alterations,
+  - **译文**：在乎花多少钱！每一个泰坦都要有变体、超级形态改造、
+- **`[18:58]`**
+  - **原文**：massive modifier. We want this mega heartwormed. Do all of it now. Add more agents. What game are we building for?
+  - **译文**：超大词条加成，我们要它狠狠 swarm 起来！现在就把这些全做出来，再加更多 Agent！——话说我们这到底是在做个啥游戏来着？
+- **`[19:09]`**
+  - **原文**：Dude, dude, dude, I need I I need to stop talking with them. I need I think I need to use Col to talk to talk to him cuz I think he he's not getting context.
+  - **译文**：老哥老哥，我得……我得别再自己跟它们扯皮了。我觉得我得让 Claude 去跟它对接沟通，因为它好像压根没理解上下文（context）。
+- **`[19:17]`**
+  - **原文**：If this works with with over at Astra, then have him render a bunch a bunch of bunch bunch of mega swarm. Like have him
+  - **译文**：如果 Astra 那边这招能行得通，那就让他去渲染一大堆、超级大一堆 mega swarm，让他
+- **`[19:25]`**
+  - **原文**：do a bunch of it. As long as that pizza doesn't crash, just just have him do all that because I can't read uh this technical uh whatever. Like I'm not I'm not perfect. Like I'm not I'm not a dev.
+  - **译文**：一口气弄一大批。只要电脑别崩就行，全丢给他去搞，因为我看不懂这些技术黑话什么的。我又不是完人，我又不是程序员（dev），
+- **`[19:35]`**
+  - **原文**：I'm not a [ __ ] I'm not a whiz. I'm not like an owner of AI. I'm not [ __ ] Sam Alman or whatever the [ __ ] who is these days. And I'm not him. Like you're
+  - **译文**：我也不是什么天才极客，我又不是 AI 公司老板，我也不是他妈的 Sam Altman 或者现在管事的随便谁，我不是那种大佬！你跟
+- **`[19:44]`**
+  - **原文**：talking to me like like I'm I'm about to change your code. You need to execute the code. That's your job. My job is to
+  - **译文**：我说话的语气，搞得好像我会自己去改你的代码一样！代码该由你去执行，那是你的工作；我的工作就是
+- **`[19:52]`**
+  - **原文**：write slop prompt. Do your job. I'll do my job and all that information swarmed.
+  - **译文**：写一坨乱七八糟的烂提示词（slop prompt）！干好你的活，我干好我的活，把所有信息全部 swarm 起来！
+- **`[19:58]`**
+  - **原文**：Super super swarm. Jesus, man. I'm so tired of it. Talking to me like like I'm Bill Gates. Like [ __ ] do the code thing. Um hello.
+  - **译文**：超级无敌 swarm！天呐兄弟，我真受够了，跟我讲话跟我是比尔·盖茨似的，去他妈的快去写代码吧！——呃，你好？
+
+---
+
+## 第四部分：临阵换帅交接 Maple 与终极炸机（20:06–25:28）
+
+- **`[20:06]`**
+  - **原文**：Hi there. I want to do a big swap from Claude to this and uh I need you to like um become the coordinator of my operation.
+  - **译文**：你好呀。我想把主力从 Claude 大迁移切到你这边来，呃，我需要你……怎么说呢，接管成为我整个工程的总协调官（coordinator）。
+- **`[20:16]`**
+  - **原文**：I can coordinate this, but we'll keep your current setup as is for now. Walk me through what Claude handles on a typical day for you.
+  - **译文**：我可以负责协调，但我们暂时先保持你目前的架构不动。先跟我说说 Claude 平时每天都在帮你处理哪些活吧。
+- **`[20:24]`**
+  - **原文**：Okay. Um I'm going to give it a buck.
+  - **译文**：行，呃，我跟你说句大实话（keep it a buck）。
+- **`[20:27]`**
+  - **原文**：This is way above my pay grade one. And two, I ain't doing all that. Claude is plugged into your [ __ ] talk with Claude
+  - **译文**：第一，这事远远超出我的能力范围；第二，我才不干这种对接的破事。Claude 已经接进你的系统里了，你自己去跟 Claude 聊，
+- **`[20:35]`**
+  - **原文**：and he can tell you what he needs. So you work with him and don't talk to me.
+  - **译文**：他会告诉你他需要什么。所以你直接找他配合，别来找我汇报。
+- **`[20:40]`**
+  - **原文**：Talk to him. Go to him. Yo, I just told um Astra Codeex voice lady that um No,
+  - **译文**：去找他聊，找他去！哟，我刚跟 Astra / Codex 语音小姐姐说——哦不，
+- **`[20:48]`**
+  - **原文**：not you. Him um that we're coming in and we're doing a swap of migration. Now I want her to become the orchestrator,
+  - **译文**：不是说你，我说的是他（Claude）——我们准备做整体迁移切换了，现在我要让她来当总编排官（orchestrator），
+- **`[20:56]`**
+  - **原文**：right? So you pretty much have to fire yourself and give your job to her and I need you to do a smooth transition. No, not you. No, no. Um, sorry, Maple. I'm
+  - **译文**：懂吧？所以你基本得把你自己炒掉，把饭碗移交给她，而且我需要你平稳完成交接。不不，不是跟你说——抱歉啊 Maple，我在
+- **`[21:05]`**
+  - **原文**：talking to Claude. Uh, yeah, Claude, you're gonna be talking to Maple, by the way. So, yeah. Now, Claude just confirmed that he's uh doing a transfer
+  - **译文**：跟 Claude 说话呢。嗯对 Claude，顺便一提你待会儿要和 Maple 对接。行，现在 Claude 已经确认他正在做全面交接
+- **`[21:13]`**
+  - **原文**：uh entirely. So, prepare to get this uh workload. And if you can't handle this workload, by the way, um I'm taking all
+  - **译文**：了。所以 Maple，准备好接手这全部工作量吧！顺便说一句，如果你扛不住这工作量，我就把所有
+- **`[21:21]`**
+  - **原文**：my business and I'm going back to Claude. Like, you're you're not going to get many. When I asked Claude to do some [ __ ] for me, he one-shoted every prompt.
+  - **译文**：生意全撤走滚回 Claude 那边，你一点机会都没有。我让 Claude 给我干活的时候，他每一条提示词都是一发入魂（one-shot）！
+- **`[21:29]`**
+  - **原文**：I yapped, I trolled, I yelled, I insulted, and he delivered the product.
+  - **译文**：我瞎扯、我搞耍、我大吼大叫、我嘴臭骂街，他最后还是把成品稳稳端上来了。
+- **`[21:34]`**
+  - **原文**：If you can't do this, you need to tell me right now.
+  - **译文**：如果你干不了这活，现在就得老实告诉我！
+- **`[21:36]`**
+  - **原文**：Okay, I'll check now. But I can't promise anything until I know what that workload looks like.
+  - **译文**：好的，我现在去检查一下。但在弄清楚具体工作量有多大之前，我没法向你做任何保证。
+- **`[21:42]`**
+  - **原文**：I do have with an attitude like this, we're not going to get anywhere. Like, if this is who you are, no, I don't care. I'm talking if this is something that you're
+  - **译文**：你摆出这种态度，我们啥事也办不成！如果这就是你的工作做派——不，我不在乎！我的意思是如果这活你
+- **`[21:50]`**
+  - **原文**：you're not up to. Okay, I need I need to know. I don't want to have this attitude. Maybe I'll check maybe. No, this is not what Claude Claude said.
+  - **译文**：根本胜任不了，我必须提前知道！我不想听你这副“或许我查查看、不敢保证”的敷衍态度，Claude 当初可不是这么说的！
+- **`[21:58]`**
+  - **原文**：[ __ ] this [ __ ] I can do whatever you want. And he made miracles. I need you to do that. All right. Hang on. I hear you.
+  - **译文**：他妈的 Claude 可是直接说“你想让我干啥都行”，然后直接创造奇迹！我需要你也做到那样！——“好吧，稍等，我明白你的意思了。”
+- **`[22:06]`**
+  - **原文**：Okay. Also, um your voice is a good volume, but the notifications are really are really um super um loud. It's so
+  - **译文**：行。还有，你说话声音大小挺合适的，但你那个提示音真的是……超级……巨他妈吵！吵得
+- **`[22:13]`**
+  - **原文**：loud. I I can't hear anything. Uh also, whenever you need I'll check that. Hold on. Hold on. Lady, let me hold it.
+  - **译文**：我啥也听不见了。还有，每当你需要——“我去查一下。”等下！等一下大姐，让我先说完！
+- **`[22:22]`**
+  - **原文**：Lady, hold up. Okay.
+  - **译文**：大姐，打住！好。
+- **`[22:24]`**
+  - **原文**：Whenever you need something from me, like you you want me to allow something, you need to you need to ask. Okay. What I need you to do if I Okay. And turn on
+  - **译文**：以后每当你需要我做什么——比如需要我点击授权某件事——你得开口问我一下，好吗？我现在要你做的就是——还有把那个
+- **`[22:32]`**
+  - **原文**：the goddamn notification sound. It's so high. I can't think. Lower it. Okay.
+  - **译文**：该死的提示音关了（/调小）！音量太高了我脑子都要炸了，调低点行不！
+- **`[22:39]`**
+  - **原文**：Okay, lady. We're off to a bad start. This is a really bad start. It's a really It's a really bad start.
+  - **译文**：大姐，咱们这开局可太糟糕了，真的太糟了，开局极其拉胯。
+- **`[22:47]`**
+  - **原文**：Okay. I am actually begging. You're sending me a bunch of notifications. I can't hear myself think. It's so loud.
+  - **译文**：行了，我是真求求你了！你一直在给我狂发提示音，吵得我连自己脑子想啥都听不见了，太吵了！
+- **`[22:55]`**
+  - **原文**：Lower the volume. I can't do it. Please. I'm begging. Stop it. I'm on it.
+  - **译文**：把音量调小啊！我快受不了了，求你了别叮咚了，停下吧！——“我正在处理。”
+- **`[23:01]`**
+  - **原文**：By the way, I don't know if you if you know this or if your owner has told you about this. I can see what you're doing in real time. You're yapping about some
+  - **译文**：顺便说一下，不知道你自己清不清楚，或者造你的老板有没有告诉过你：我是能实时看到你在后台干嘛的！你正在那儿跟 Claude
+- **`[23:08]`**
+  - **原文**：[ __ ] to Claude and it's making me it's making me angry because I can still hear the notifications. You're still yapping and you're not fixing the
+  - **译文**：扯皮个没完，快把我气死了，因为提示音还在狂响，你还在那儿叨叨个不停，根本没去修那个
+- **`[23:16]`**
+  - **原文**：notification. Oh my god. I I'm Okay, I will I will step away from the computer.
+  - **译文**：提示音啊！我的天呐！行，我先离开电脑一会儿。
+- **`[23:20]`**
+  - **原文**：I'm going to go blow my nose. When I come back, it's better to be fixed. I actually It's like you're doing on purpose. I'm
+  - **译文**：我去擤个鼻涕。等我回来的时候，这问题最好已经给我修好了。我真的觉得你像是故意的！我
+- **`[23:28]`**
+  - **原文**：trying to tell you something and you're blasting my ears in the middle in the middle of my sentence. There has to be a notification setting a sound or
+  - **译文**：话刚说到一半，你就猛轰我的耳朵！肯定有个什么通知音效设置之类的东西，
+- **`[23:36]`**
+  - **原文**：whatever. It's doing it's doing a plump a plump plump like man whatever. Dude,
+  - **译文**：一直“噗咚、噗咚、噗咚”响个不停，算了随它去吧，老兄。
+- **`[23:44]`**
+  - **原文**：I forgot what I asked earlier, so I'm going to ask the question again that I actually wanted. You know, like when we're talking about the orchestrator, like are you are you now the leader of
+  - **译文**：我忘了我刚才问啥了，所以我再重新问一遍我真正想问的事：就是咱们刚才聊的总编排官，你现在到底是不是
+- **`[23:52]`**
+  - **原文**：this operation? Like do you now conduct like if I want to keep working on this project, do I go to you and I say, "Yo, let's do this and let's do that." Or do
+  - **译文**：整个项目的老大？就是说接下来我想继续做这个项目，我是找你说“嘿，咱们干这个干那个”，还是说
+- **`[24:00]`**
+  - **原文**：I say I go to Claude or what what do I have to do? I'll check that.
+  - **译文**：我得去找 Claude，到底该找谁啊？——“我去查一下。”
+- **`[24:06]`**
+  - **原文**：I need your input in the app to proceed with the offline Titan support. Like I was saying, I I'm severely considering
+  - **译文**：“我需要你在应用里输入确认，才能继续推进离线泰坦支持功能。”——就像我刚才说的，我现在非常认真地在考虑
+- **`[24:13]`**
+  - **原文**：uh going away from the uh talking conversation uh uh mode where I give the prompts I give the prompts with the microphone and you just execute whatever
+  - **译文**：放弃这种语音对话模式了——就是我拿麦克风直接口述提示词、然后你直接执行我说的东西的那种模式，
+- **`[24:21]`**
+  - **原文**：I say in there uh from my sound bite, right? Because whenever me and you speak, I think I'm wasting my time and I feel you're stalling me out or trolling.
+  - **译文**：因为每次我跟你语音讲话，我都觉得在浪费时间，感觉你一直在故意拖延或者耍我（trolling），
+- **`[24:30]`**
+  - **原文**：It's hard to tell. It makes me severely angry. You know what I mean? Mhm.
+  - **译文**：真分不清你是不是故意的，这让我非常上火，懂我意思吧？“嗯哼。”
+- **`[24:36]`**
+  - **原文**：Oh, we're going to have a lot of Titans, huh? How many? I'll check that.
+  - **译文**：哦，看来咱们很快会有一大堆泰坦了是吧？有多少个？——“我去查一下。”
+- **`[24:42]`**
+  - **原文**：Um, is that a bug? Uh, I put the crate down at the opener guy and he's just kind of stalling it. He's not opening it. Is it? I've never seen a bug like
+  - **译文**：嗯，这算是个 Bug 吗？我把箱子放到开箱 NPC 那儿了，他就一直卡着不动、也不开箱。这是 Bug 吗？我从没见过这种
+- **`[24:50]`**
+  - **原文**：that before. Fix the [ __ ] uh thing about the boxes and send it to live servers so I can use it right now. Like,
+  - **译文**：奇怪的 Bug。赶紧把这破箱子的 Bug 给老子修好，推到线上正式服，让我现在就能玩！
+- **`[24:56]`**
+  - **原文**：swarm the [ __ ] out of this. Swarm all of it. Everything swarmed at this point.
+  - **译文**：给我往死里 swarm 这个！全部给我 swarm 起来！事到如今，所有东西统统给我 swarm！
+- **`[25:02]`**
+  - **原文**：I've been live long enough. I don't give a [ __ ] If it crashes my PC, so be it.
+  - **译文**：老子直播已经够久了，爱咋咋地！就算把我的电脑直接干崩溃，那也认了！
+- **`[25:06]`**
+  - **原文**：Swarm everything to the maximum capacity. Swarm it until there's some more [ __ ] water in the local pond.
+  - **译文**：把所有任务全部 swarm 到极限最大负载！给我一直 swarm 到当地池塘里再也不剩一滴水为止！
+- **`[25:12]`**
+  - **原文**：God damn.
+  - **译文**：见鬼。
+- **`[25:19]`**
+  - **原文**：[music]
+  - **译文**：[音乐]
+- **`[25:28]`**
+  - **原文**：[music]
+  - **译文**：[音乐]
